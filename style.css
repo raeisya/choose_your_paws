@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: rgb(255, 111, 248);
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: rgba(245, 210, 83, 0.718);
+  color: white;
+  width: 350px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(255, 222, 144);
+  color: black;
+}
+.card img {
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
